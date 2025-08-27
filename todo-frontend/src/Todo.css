@@ -1,0 +1,22 @@
+/* Todo.css */
+body {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px 30px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* (rest of CSS I gave earlier) */
